@@ -1,0 +1,27 @@
+{
+  "name": "7945db",
+  "version": "1.0.0",
+  "description": "basit noSQL database",
+  "keywords": [
+    "database",
+    "db"
+  ],
+  "homepage": "https://github.com/sbusiedcake7945/7945db#readme",
+  "bugs": {
+    "url": "https://github.com/sbusiedcake7945/7945db/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sbusiedcake7945/7945db.git"
+  },
+  "license": "MIT",
+  "author": "sbusiedcake7945",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
